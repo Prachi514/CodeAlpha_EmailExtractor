@@ -1,0 +1,4 @@
+careers@example.com
+hr@example.com
+support@example.com
+tech@example.com

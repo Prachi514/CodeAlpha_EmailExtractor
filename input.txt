@@ -1,0 +1,5 @@
+Contact HR at hr@example.com.
+For support, email support@example.com.
+Send your resume to careers@example.com.
+For technical queries, contact tech@example.com.
+Contact HR again at hr@example.com.
